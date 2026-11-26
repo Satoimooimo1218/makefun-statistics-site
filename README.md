@@ -1,5 +1,7 @@
 # Nippon in Numbers
 
+[![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539) [![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/Satoimooimo1218/makefun-statistics-site/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539) [![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/Satoimooimo1218/makefun-statistics-site/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539)
+
 An original national-statistics site for make.fun's "Make the best
 national statistics site" bounty: Japan's official statistics presented
 as a readable page instead of a spreadsheet.
@@ -38,3 +40,7 @@ writes `dossier.json` with the vendored make.fun library. Try it with
 `MAKEFUN_OUTPUT_DIR=out node main.ts`. The screenshots are real renders
 of the running site in headless Chrome (three desktop views and one
 390×844 phone view), each under the 256 KiB cap.
+
+## Referral
+
+Building on make.fun too? Join with referral code **jwj4pxny**: https://make.fun/r/jwj4pxny
