@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nippon in Numbers — Japan's national statistics</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="brand"><span class="brand-mark">日</span><div>
+    <h1>Nippon in Numbers</h1>
+    <p>Japan's national statistics, without the spreadsheet</p>
+  </div></div>
+  <nav class="tabs" role="tablist">
+    <button data-view="overview" class="active">Overview</button>
+    <button data-view="prefectures">47 Prefectures</button>
+    <button data-view="trends">Trends</button>
+    <button data-view="compare">Compare</button>
+  </nav>
+</header>
+
+<main>
+  <section id="view-overview" class="view active">
+    <div class="cards" id="headline-cards"></div>
+    <div class="panel">
+      <h2>One country, 47 pieces</h2>
+      <p class="lede">Tokyo holds one person in nine. Hokkaido is 22% of the land
+      and 4% of the people. Pick a prefecture to see how the country is put together.</p>
+      <div class="bar-list" id="top-bars"></div>
+    </div>
+    <div class="panel">
+      <h2>Population pyramid, 2024</h2>
+      <canvas id="pyramid" width="880" height="430"></canvas>
+      <p class="note">The bulge at 50–54 is the second baby boom; the narrow base is
+      why the total is now falling by roughly 800,000 people a year.</p>
+    </div>
+  </section>
+
+  <section id="view-prefectures" class="view">
+    <div class="tools">
+      <input id="search" type="search" placeholder="Search a prefecture or region…" aria-label="Search prefectures">
+      <select id="sort" aria-label="Sort prefectures">
+        <option value="pop">Largest population</option>
+        <option value="density">Densest</option>
+        <option value="area">Largest area</option>
+        <option value="name">Name A–Z</option>
+      </select>
+    </div>
+    <div class="table-wrap"><table id="pref-table">
+      <thead><tr><th>#</th><th>Prefecture</th><th>Region</th><th>Population</th><th>Area km²</th><th>People / km²</th><th>Share</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <p class="note" id="table-note"></p>
+  </section>
+
+  <section id="view-trends" class="view">
+    <div class="panel">
+      <h2>A century of population</h2>
+      <canvas id="trend-pop" width="880" height="340"></canvas>
+      <p class="note">Census counts 1920–2020 and the 2024 estimate. The peak was
+      128.1 million in 2010; every year since has been lower.</p>
+    </div>
+    <div class="panel">
+      <h2>The ageing curve</h2>
+      <canvas id="trend-aging" width="880" height="340"></canvas>
+      <p class="note">Share of the population aged 65 or over. Japan crossed 7% in 1970,
+      14% in 1994 and 21% in 2007 — each step faster than the last.</p>
+    </div>
+  </section>
+
+  <section id="view-compare" class="view">
+    <div class="tools">
+      <select id="cmp-a" aria-label="First prefecture"></select>
+      <span class="vs">vs</span>
+      <select id="cmp-b" aria-label="Second prefecture"></select>
+    </div>
+    <div class="compare-grid" id="compare-grid"></div>
+  </section>
+</main>
+
+<footer><p id="sources"></p></footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
